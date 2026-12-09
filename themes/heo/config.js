@@ -24,8 +24,8 @@ const CONFIG = {
 
   // 首页顶部通知条滚动内容，如不需要可以留空 []
   HEO_NOTICE_BAR: [
-    { title: '欢迎来到我的博客', url: 'https://www.268898.xyz' },
-    { title: '专注实用技术与生活创作', url: 'https://www.268898.xyz' }
+    { title: '欢迎来到我的博客', url: 'https://www.chaonote.com' },
+    { title: '专注实用技术与生活创作', url: 'https://www.chaonote.com' }
   ],
 
   // 英雄区左右侧组件颠倒位置
@@ -39,7 +39,7 @@ const CONFIG = {
   HEO_HERO_TITLE_3: '268898.xyz',
   HEO_HERO_TITLE_4: '新版上线',
   HEO_HERO_TITLE_5: 'XiaoChao',
-  HEO_HERO_TITLE_LINK: 'https://www.268898.xyz',
+  HEO_HERO_TITLE_LINK: 'https://www.chaonote.com',
   // 英雄区遮罩文字
   HEO_HERO_COVER_TITLE: '随便逛逛',
 
@@ -73,7 +73,7 @@ const CONFIG = {
   HEO_INFO_CARD_URL2: 'https://space.bilibili.com/6723955',
   HEO_INFO_CARD_ICON2: 'fa-brands fa-youtube',
   HEO_INFO_CARD_ICON_ORCID: 'fab fa-orcid',
-  HEO_INFO_CARD_URL3: 'https://www.268898.xyz',
+  HEO_INFO_CARD_URL3: 'https://www.chaonote.com',
   HEO_INFO_CARD_TEXT3: '了解更多',
 
   // 用户技能图标
@@ -140,7 +140,7 @@ const CONFIG = {
   HEO_SOCIAL_CARD_TITLE_1: '交流频道',
   HEO_SOCIAL_CARD_TITLE_2: '加入我们的社群讨论分享',
   HEO_SOCIAL_CARD_TITLE_3: '点击加入社群',
-  HEO_SOCIAL_CARD_URL: 'https://www.268898.xyz',
+  HEO_SOCIAL_CARD_URL: 'https://www.chaonote.com',
 
   // 底部统计面板文案
   HEO_POST_COUNT_TITLE: '文章数:',
