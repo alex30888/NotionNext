@@ -36,7 +36,7 @@ const CONFIG = {
   // 英雄区(首页顶部大卡)
   HEO_HERO_TITLE_1: '分享知识',
   HEO_HERO_TITLE_2: '与记录生活',
-  HEO_HERO_TITLE_3: '268898.xyz',
+  HEO_HERO_TITLE_3: 'chaonote.com',
   HEO_HERO_TITLE_4: '新版上线',
   HEO_HERO_TITLE_5: 'XiaoChao',
   HEO_HERO_TITLE_LINK: 'https://www.chaonote.com',
